@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agencia Digital | Soluciones Creativas</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">
+          <h1>AgenciaDigital</h1>
+        </div>
+        <div class="menu-toggle" id="mobile-menu">
+          <i class="fas fa-bars"></i>
+        </div>
+        <ul class="nav-list">
+          <li><a href="#hero" title="Inicio"><i class="fas fa-home"></i> <span>Inicio</span></a></li>
+          <li><a href="#about" title="Acerca"><i class="fas fa-info-circle"></i> <span>Acerca</span></a></li>
+          <li><a href="#services" title="Servicios"><i class="fas fa-briefcase"></i> <span>Servicios</span></a></li>
+          <li><a href="#contact" title="Contacto"><i class="fas fa-envelope"></i> <span>Contacto</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+    
+  <!-- Sección Hero -->
+  <section id="hero">
+    <div class="container hero-content">
+      <h1>Impulsa tu negocio digital</h1>
+      <p>Transforma tu presencia online con soluciones creativas y efectivas.</p>
+      <a href="#contact" class="btn">Contáctanos</a>
+    </div>
+  </section>
+
+  <!-- Sección Acerca -->
+  <section id="about">
+    <div class="container">
+      <h2>Acerca de Nosotros</h2>
+      <div class="content">
+        <div class="box">
+          <h3>Nuestra Misión</h3>
+          <p>Ayudamos a empresas a crecer en el mundo digital mediante estrategias innovadoras y personalizadas.</p>
+        </div>
+        <div class="box">
+          <h3>Nuestra Visión</h3>
+          <p>Ser líderes en soluciones digitales, marcando la diferencia con creatividad y compromiso.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Servicios -->
+  <section id="services">
+    <div class="container">
+      <h2>Nuestros Servicios</h2>
+      <div class="content">
+        <div class="box">
+          <h3>Diseño Web</h3>
+          <p>Desarrollamos sitios web modernos, responsivos y atractivos que potencian tu marca.</p>
+        </div>
+        <div class="box">
+          <h3>Marketing Digital</h3>
+          <p>Estrategias efectivas para mejorar tu alcance y aumentar tus conversiones.</p>
+        </div>
+        <div class="box">
+          <h3>SEO & SEM</h3>
+          <p>Optimización y campañas publicitarias para que tu negocio se destaque en línea.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sección Contacto -->
+  <section id="contact">
+    <div class="container">
+      <h2>Contacto</h2>
+      <form id="contactForm">
+        <input type="text" id="name" name="name" placeholder="Tu nombre" required>
+        <input type="email" id="email" name="email" placeholder="Tu email" required>
+        <textarea id="message" name="message" rows="5" placeholder="Tu mensaje" required></textarea>
+        <button type="submit">Enviar Mensaje</button>
+      </form>
+      <div id="response" class="response"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p>&copy; 2025 AgenciaDigital. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
